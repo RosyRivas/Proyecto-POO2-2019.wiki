@@ -4,7 +4,7 @@
 # Integrantes:
 * 
 *
-*  
+*Rivas Rodriguez Rosa  
 
 # Visión:
 El sistema de recomendación de películas permitirá a un usuario visualizar el top de las películas recomendadas dependiendo del puntaje que cada usuario le otorgue, le permitirá puntuar películas desde su perfil, escribir una breve reseña o acceder desde la la aplicación de reseñas a sitios donde poder ver la película online, recomendar cines cercanos para ver la película.
