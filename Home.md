@@ -1,9 +1,9 @@
 # Nombre del proyecto:
-# Nombre del Grupo: La comunidad del Anillo 
+## Nombre del Grupo: La comunidad del Anillo 
 
-# Integrantes:
+##### ### ###  Integrantes:
 * 
-*
+* Zakowicz Osvaldo Emanuel
 * Rivas Rodriguez Rosa  
 
 # Visión:
